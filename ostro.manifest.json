@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0",
+  "type": "skills",
+  "slug": "secure-api-and-sql-guard",
+  "displayName": "Zero-Trust API, SQL & Secret Security Guard",
+  "version": "1.0.0",
+  "category": "security",
+  "tags": [
+    "security",
+    "owasp",
+    "sql",
+    "secrets",
+    "sandbox"
+  ],
+  "publisherTier": "official_default",
+  "removable": true,
+  "audience": "agent_callable",
+  "description": "Audits and hardens code against SQL injection, path traversal, SSRF, secret leakage, and privilege escalation.",
+  "author": "Amar Kumar Singh <amar@ostrojs.com> (https://github.com/OstroCowork)",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/OstroCowork/secure-api-and-sql-guard#readme",
+  "bugs": {
+    "url": "https://github.com/OstroCowork/secure-api-and-sql-guard/issues"
+  },
+  "repository": {
+    "type": "git",
+    "provider": "github",
+    "url": "https://github.com/OstroCowork/secure-api-and-sql-guard.git",
+    "directory": "",
+    "branch": "main",
+    "browseUrl": "https://github.com/OstroCowork/secure-api-and-sql-guard"
+  }
+}
